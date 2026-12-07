@@ -162,8 +162,8 @@ function verifyEmailNotice(action: ReactNode): Notice {
 const UPSELL_NOTICE: Notice = {
   tone: 'neutral',
   icon: Sparkles,
-  title: 'Send emails without Plunk branding',
-  body: 'Emails on the free plan include a “Powered by Plunk” badge. Upgrade to remove it.',
+  title: 'Send emails without MagicOffice branding',
+  body: 'Emails on the free plan include a “Powered by MagicOffice” badge. Upgrade to remove it.',
   action: (
     <Button asChild size="sm">
       <Link href="/settings?tab=billing">Upgrade</Link>

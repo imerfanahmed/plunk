@@ -10,7 +10,7 @@ const DOT_GRID: React.CSSProperties = {
 };
 
 /**
- * The page shell for signing in and account setup: one centred column under the Plunk mark,
+ * The page shell for signing in and account setup: one centred column under the MagicOffice mark,
  * no card, and an optional footer pinned to the bottom of the page (legal text).
  */
 export function AuthLayout({
@@ -31,7 +31,14 @@ export function AuthLayout({
       <main className="relative flex flex-1 justify-center px-6">
         <div className="w-full max-w-[360px] pt-[max(3rem,12vh)] pb-16 sm:pt-[max(4rem,24vh)]">
           <div className="mx-auto mb-6 flex h-11 w-11 items-center justify-center rounded-xl border border-neutral-200 bg-white shadow-[0_1px_2px_rgba(0,0,0,0.05),0_4px_12px_-4px_rgba(0,0,0,0.06)]">
-            <Image src="/assets/logo.svg" alt="" aria-hidden width={22} height={22} priority />
+            <Image
+              src="/assets/magicoffice-mark.png"
+              alt="MagicOffice"
+              width={29}
+              height={22}
+              className="h-[22px] w-auto"
+              priority
+            />
           </div>
           <h1 className="text-center text-2xl font-semibold tracking-[-0.02em] text-balance text-neutral-900">
             {title}

@@ -1399,7 +1399,7 @@ export class CampaignService {
     // No variable replacement for test emails
     await sendRawEmail({
       from: {
-        name: campaign.fromName || project.name || 'Plunk',
+        name: campaign.fromName || project.name || 'MagicOffice Email Server',
         email: campaign.from,
       },
       to: [testEmail],

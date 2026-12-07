@@ -64,7 +64,7 @@ function RecoveryCodesStep({
 
   const download = () => {
     const body = [
-      `Plunk recovery codes for ${email}`,
+      `MagicOffice Email Server recovery codes for ${email}`,
       `Created ${new Date().toLocaleString()}`,
       '',
       ...codes,

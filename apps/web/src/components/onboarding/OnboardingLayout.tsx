@@ -39,9 +39,16 @@ export function OnboardingLayout({step, totalSteps = 2, maxWidthClass = 'max-w-2
       <header className="flex items-center justify-between px-6 py-5 sm:px-10">
         <Link href="/" className="flex items-center gap-2.5">
           <div className="h-8 w-8 rounded-lg bg-white shadow-sm border border-neutral-200 flex items-center justify-center p-1">
-            <Image src="/assets/logo.svg" alt="" aria-hidden width={24} height={24} />
+            <Image
+              src="/assets/magicoffice-mark.png"
+              alt=""
+              aria-hidden
+              width={30}
+              height={23}
+              className="h-[23px] w-auto"
+            />
           </div>
-          <span className="text-lg font-bold tracking-tight text-neutral-900">Plunk</span>
+          <span className="text-lg font-bold tracking-tight text-neutral-900">MagicOffice <span className="font-medium text-neutral-500">Email Server</span></span>
         </Link>
 
         <div className="hidden sm:flex items-center gap-2 text-xs font-medium text-neutral-500">

@@ -972,7 +972,7 @@ export class SecurityService {
           'Authorization': `Bearer ${OPENROUTER_API_KEY}`,
           'Content-Type': 'application/json',
           'HTTP-Referer': 'https://useplunk.com',
-          'X-Title': 'Plunk Email Platform',
+          'X-Title': 'MagicOffice Email Server',
         },
         body: JSON.stringify({
           model: OPENROUTER_MODEL,

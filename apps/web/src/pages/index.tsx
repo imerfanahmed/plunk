@@ -338,7 +338,7 @@ export default function Index() {
     w.__plunkHi = true;
     // eslint-disable-next-line no-console
     console.log(
-      '%cPlunk%c  Built for developers who care about email.\nFound a rough edge? support@useplunk.com',
+      '%cMagicOffice Email Server%c  Built for developers who care about email.\nFound a rough edge? support@magicoffice.co.uk',
       'font: 600 14px ui-sans-serif, system-ui; color: #0a0a0a; background: #f5f5f5; padding: 2px 8px; border-radius: 4px;',
       'color: #525252; font: 12px ui-sans-serif, system-ui;',
     );
@@ -569,7 +569,7 @@ export default function Index() {
           <Card>
             <CardHeader>
               <CardTitle>API keys</CardTitle>
-              <CardDescription>Use these keys to integrate with Plunk</CardDescription>
+              <CardDescription>Use these keys to integrate with MagicOffice Email Server</CardDescription>
             </CardHeader>
             <CardContent>
               {activeProject ? (

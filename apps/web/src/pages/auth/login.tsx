@@ -199,7 +199,7 @@ function ResetPasswordStep({initialEmail, onBack}: {initialEmail: string; onBack
         title="Check your email"
         description={
           <>
-            If <span className="font-medium text-neutral-900">{email}</span> has a Plunk account, a link to set a new
+            If <span className="font-medium text-neutral-900">{email}</span> has a MagicOffice Email Server account, a link to set a new
             password is on its way.
           </>
         }
@@ -353,7 +353,7 @@ export default function Login() {
     <>
       <NextSeo title="Log in" />
       <AuthLayout
-        title="Log in to Plunk"
+        title="Log in to MagicOffice Email Server"
         footer={
           // Continuing with Google or GitHub here creates an account for a new user, who never
           // sees the signup page.

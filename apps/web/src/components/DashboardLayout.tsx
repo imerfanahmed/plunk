@@ -102,8 +102,19 @@ export function DashboardLayout({children}: DashboardLayoutProps) {
     <>
       <div className="h-16 flex items-center justify-between px-6 border-b border-neutral-200">
         <div className="flex items-center gap-2">
-          <Image src="/assets/logo.png" alt="Plunk" width={28} height={28} className="rounded" />
-          <h1 className="text-xl font-bold text-neutral-900">Plunk</h1>
+          <div className="flex flex-col">
+            <Image
+              src="/assets/magicoffice-logo.png"
+              alt="MagicOffice"
+              width={120}
+              height={28}
+              className="h-7 w-auto"
+              priority
+            />
+            <span className="mt-0.5 text-[10px] font-medium uppercase tracking-[0.18em] text-neutral-500">
+              Email Server
+            </span>
+          </div>
         </div>
         <button
           onClick={() => document.dispatchEvent(new KeyboardEvent('keydown', {key: 'k', metaKey: true, bubbles: true}))}
@@ -290,8 +301,7 @@ export function DashboardLayout({children}: DashboardLayoutProps) {
             <Menu className="h-6 w-6 text-neutral-900" />
           </button>
           <div className="flex items-center gap-2 ml-4">
-            <Image src="/assets/logo.png" alt="Plunk" width={24} height={24} className="rounded" />
-            <h1 className="text-lg font-bold text-neutral-900">Plunk</h1>
+            <Image src="/assets/magicoffice-logo.png" alt="MagicOffice" width={103} height={24} className="h-6 w-auto" />
           </div>
         </div>
 

@@ -168,8 +168,15 @@ function ProviderAttribution({translator, page}: {translator: Translator; page: 
         rel="noopener noreferrer"
         className="inline-flex items-center gap-1 rounded-sm align-bottom font-medium text-neutral-600 transition-colors hover:text-neutral-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900 focus-visible:ring-offset-2"
       >
-        <Image src="/assets/logo.svg" alt="" aria-hidden width={12} height={12} className="opacity-80" />
-        Plunk
+        <Image
+          src="/assets/magicoffice-mark.png"
+          alt=""
+          aria-hidden
+          width={12}
+          height={9}
+          className="h-3 w-auto opacity-80"
+        />
+        MagicOffice
       </a>
       {after}
     </p>

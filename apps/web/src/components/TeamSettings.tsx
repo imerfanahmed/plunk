@@ -363,7 +363,7 @@ export function TeamSettings({projectId, currentUserRole, currentUserId}: TeamSe
         onOpenChange={open => !open && setMemberToRemove(null)}
         onConfirm={handleRemoveMember}
         title={`Remove ${memberToRemove?.email}?`}
-        description="They lose access to this project immediately. Their Plunk account is not affected."
+        description="They lose access to this project immediately. Their MagicOffice Email Server account is not affected."
         icon={UserMinus}
         confirmText="Remove member"
         loadingText="Removing…"

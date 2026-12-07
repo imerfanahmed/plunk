@@ -83,7 +83,7 @@ export default function Signup() {
         <NextSeo title="Sign up" />
         <AuthLayout
           title="Signups are turned off"
-          description="This Plunk instance doesn’t accept new accounts. Ask your administrator if you think this is a mistake."
+          description="This MagicOffice Email Server instance doesn’t accept new accounts. Ask your administrator if you think this is a mistake."
         >
           <p className="text-center text-sm">
             <Link href="/auth/login" className={switchLinkClassName}>

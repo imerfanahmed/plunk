@@ -181,7 +181,7 @@ export function QuickStart({setupState, isLoading}: QuickStartProps) {
       id: 'subscription',
       icon: Shield,
       title: 'Upgrade your plan',
-      description: 'Remove Plunk branding from your emails.',
+      description: 'Remove MagicOffice branding from your emails.',
       link: '/settings?tab=billing',
       linkText: 'Upgrade',
       isCompleted: false,

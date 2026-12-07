@@ -25,7 +25,7 @@ export function EmailVerificationEmail({
         </Heading>
 
         <Text className="mb-8 mt-0 text-base leading-relaxed text-gray-600">
-          Thanks for signing up! Please verify your email address to get started with Plunk.
+          Thanks for signing up! Please verify your email address to get started with MagicOffice Email Server.
         </Text>
 
         <Section className="mb-8">
@@ -45,7 +45,7 @@ export function EmailVerificationEmail({
         </Section>
 
         <Text className="mb-0 mt-0 text-sm text-gray-500">
-          This link will expire in 1 hour. If you didn't sign up for Plunk, you can safely ignore this email.
+          This link will expire in 1 hour. If you didn't sign up for MagicOffice Email Server, you can safely ignore this email.
         </Text>
       </Section>
 

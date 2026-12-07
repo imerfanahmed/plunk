@@ -499,7 +499,7 @@ export function DomainsSettings({projectId}: DomainsSettingsProps) {
       <Card className="overflow-hidden">
         <CardHeader>
           <CardTitle>Domains</CardTitle>
-          <CardDescription>Send from your own address instead of a Plunk one.</CardDescription>
+          <CardDescription>Send from your own address instead of a shared one.</CardDescription>
         </CardHeader>
         <CardContent>
           <Form {...form}>

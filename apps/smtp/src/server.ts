@@ -500,7 +500,7 @@ function createSMTPServer(options: {secure: boolean; port: number; key?: Buffer;
     onMailFrom: handleMailFrom,
     onRcptTo: handleRcptTo,
     onData: handleData,
-    banner: 'Plunk SMTP Relay',
+    banner: 'MagicOffice Email Server SMTP Relay',
     size: MAX_ATTACHMENT_SIZE_MB * 1024 * 1024,
     authOptional: false,
   };
@@ -559,7 +559,7 @@ function validateEnvironment(): void {
 }
 
 async function main(): Promise<void> {
-  signale.info('Starting Plunk SMTP Relay...');
+  signale.info('Starting MagicOffice Email Server SMTP Relay...');
 
   validateEnvironment();
 

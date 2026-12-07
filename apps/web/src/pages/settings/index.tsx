@@ -495,7 +495,7 @@ export default function Settings() {
                   <div className="flex items-center justify-between">
                     <div>
                       <CardTitle>API keys</CardTitle>
-                      <CardDescription>Use these keys to integrate with the Plunk API</CardDescription>
+                      <CardDescription>Use these keys to integrate with the MagicOffice Email Server API</CardDescription>
                     </div>
                     <Button type="button" variant="outline" size="sm" onClick={promptRegenerateKeys}>
                       Regenerate keys
@@ -614,7 +614,7 @@ export default function Settings() {
                                 <span className="font-medium">Update your billing</span>
                               </div>
                               <p className="text-sm text-neutral-600">
-                                Plunk now bills everyone in euros, at €0.001 per email. Your card can still pay in its
+                                MagicOffice Email Server now bills everyone in euros, at €0.001 per email. Your card can still pay in its
                                 own currency. Your usage so far is billed on your current subscription when you switch.
                               </p>
                             </div>

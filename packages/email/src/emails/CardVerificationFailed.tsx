@@ -47,7 +47,7 @@ export function CardVerificationFailedEmail({
 
         <Text className="mb-8 mt-0 text-sm leading-relaxed text-gray-600">
           Some cards — most often prepaid, virtual, and single-use cards — allow a payment you approve yourself but
-          refuse recurring charges made later on your behalf. Because Plunk bills for usage at the end of each month,
+          refuse recurring charges made later on your behalf. Because MagicOffice Email Server bills for usage at the end of each month,
           we need a card that accepts both.
         </Text>
 

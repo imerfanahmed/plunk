@@ -17,11 +17,11 @@ interface TwoFactorChangedEmailProps {
 const COPY: Record<TwoFactorEvent, {heading: string; body: string}> = {
   'enabled': {
     heading: 'Two-factor authentication is on',
-    body: 'From now on, signing in to Plunk with your password also asks for a code from your authenticator app.',
+    body: 'From now on, signing in to MagicOffice Email Server with your password also asks for a code from your authenticator app.',
   },
   'disabled': {
     heading: 'Two-factor authentication is off',
-    body: 'Signing in to Plunk now only needs your password. Your authenticator app and recovery codes no longer work.',
+    body: 'Signing in to MagicOffice Email Server now only needs your password. Your authenticator app and recovery codes no longer work.',
   },
   'recovery-codes-regenerated': {
     heading: 'New recovery codes were created',
@@ -29,7 +29,7 @@ const COPY: Record<TwoFactorEvent, {heading: string; body: string}> = {
   },
   'recovery-code-used': {
     heading: 'A recovery code was used to sign in',
-    body: 'Someone signed in to your Plunk account with your password and one of your recovery codes.',
+    body: 'Someone signed in to your MagicOffice Email Server account with your password and one of your recovery codes.',
   },
 };
 
@@ -75,7 +75,7 @@ export function TwoFactorChangedEmail({
 
         <Section className="mb-8 rounded-lg bg-amber-50 px-6 py-4" style={{border: '1px solid #fbbf24'}}>
           <Text className="mb-0 mt-0 text-sm leading-relaxed text-amber-900">
-            If this wasn't you, someone else may know your password. Reset it right away from the Plunk login page.
+            If this wasn't you, someone else may know your password. Reset it right away from the MagicOffice Email Server login page.
           </Text>
         </Section>
       </Section>
