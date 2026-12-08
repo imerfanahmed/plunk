@@ -299,6 +299,9 @@ async function handleAuth(
     });
 
     if (!project) {
+      // Logged for fail2ban: an unknown API key is the only way SMTP auth
+      // fails here, and the source address is what makes guessing bannable.
+      signale.warn(`SMTP authentication failed from ${session.remoteAddress ?? 'unknown IP'}: unknown API key`);
       return callback(new Error('Invalid API key'));
     }
 
