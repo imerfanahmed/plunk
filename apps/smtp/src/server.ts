@@ -276,10 +276,9 @@ async function handleAuth(
   callback: (err: Error | null | undefined, response?: SMTPServerAuthenticationResponse) => void,
 ): Promise<void> {
   try {
-    if (auth.username?.toLowerCase() !== 'plunk') {
-      return callback(new Error('Invalid username'));
-    }
-
+    // The API key in the password field identifies the project, so the username
+    // is free-form. Accepting any value (including none) lets clients use their
+    // own convention instead of a product-specific placeholder.
     const project = await prisma.project.findUnique({
       where: {
         secret: auth.password,
