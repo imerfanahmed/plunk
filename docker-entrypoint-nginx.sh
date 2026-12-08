@@ -140,6 +140,9 @@ module.exports = {
       env: {
         NODE_ENV: 'production',
         API_URI: '${API_URI}',
+        // The API runs beside the relay in this image, so call it on loopback
+        // and forward the SMTP client address for IP allowlist checks.
+        API_INTERNAL_URI: 'http://127.0.0.1:8080',
         SMTP_DOMAIN: '${SMTP_DOMAIN:-}',
         PORT_SECURE: '465',
         PORT_SUBMISSION: '587',

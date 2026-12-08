@@ -19,6 +19,11 @@ import {prisma} from './database/prisma.js';
 import {extractCustomHeaders, toApiAttachments} from './message.js';
 
 const API_URI = process.env.API_URI ?? 'http://localhost:3000';
+// Optional URL for API calls from the relay. The all-in-one image runs the API
+// on loopback, so the relay can skip the public entrypoint and pass the
+// authenticated client's address for per-project IP allowlist checks. Without
+// it (separate SMTP container or host) the public API URI is used.
+const API_INTERNAL_URI = process.env.API_INTERNAL_URI ?? '';
 const SMTP_DOMAIN = process.env.SMTP_DOMAIN ?? '';
 const MAX_RECIPIENTS = parseInt(process.env.MAX_RECIPIENTS ?? '5', 10);
 const MAX_ATTACHMENT_SIZE_MB = parseInt(process.env.MAX_ATTACHMENT_SIZE_MB ?? '10', 10);
@@ -476,12 +481,23 @@ function handleData(
     }
 
     try {
-      const response = await fetch(`${API_URI}/v1/send`, {
+      const apiUrl = API_INTERNAL_URI || API_URI;
+      const headers: Record<string, string> = {
+        'Content-Type': 'application/json',
+        'Authorization': `Bearer ${session.user}`,
+      };
+
+      // The API trusts X-Forwarded-For from loopback (TRUST_PROXY=loopback), so
+      // this restores the real client address when the relay calls the API
+      // directly. The relay has already authenticated the client and enforced
+      // the allowlist on this address, so the API can safely re-check it.
+      if (API_INTERNAL_URI && session.remoteAddress) {
+        headers['X-Forwarded-For'] = session.remoteAddress;
+      }
+
+      const response = await fetch(`${apiUrl}/v1/send`, {
         method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'Authorization': `Bearer ${session.user}`,
-        },
+        headers,
         body: JSON.stringify({
           from: from,
           to: recipients,
@@ -581,6 +597,15 @@ function validateEnvironment(): void {
     process.exit(1);
   }
 
+  if (API_INTERNAL_URI) {
+    try {
+      new URL(API_INTERNAL_URI);
+    } catch {
+      signale.fatal('API_INTERNAL_URI must be a valid URL');
+      process.exit(1);
+    }
+  }
+
   signale.success('Environment configuration validated');
 }
 
@@ -589,7 +614,7 @@ async function main(): Promise<void> {
 
   validateEnvironment();
 
-  signale.info(`API endpoint: ${API_URI}`);
+  signale.info(`API endpoint: ${API_INTERNAL_URI || API_URI}`);
   signale.info(`Max recipients per email: ${MAX_RECIPIENTS}`);
 
   if (SMTP_DOMAIN) {
